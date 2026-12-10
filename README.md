@@ -4,7 +4,7 @@ This repository houses all of the community-curated content for GitHub Topics an
 
 [Topics](https://help.github.com/articles/about-topics/) help you explore repositories in a particular subject area, learn more about that subject, and find projects to contribute to.
 
-[Collections](https://github.com/collections) help you discover hand-picked repositories, developers, organizations, videos, and articles that share a common theme.
+[Muhammad Alif Adha Bin Samad](https://github.com/collections) help you discover hand-picked repositories, developers, organizations, videos, and articles that share a common theme.
 
 If you want to suggest edits to an existing Topic page or Collection, or curate a new one, read our [contributing guide](CONTRIBUTING.md) to get started.
 
